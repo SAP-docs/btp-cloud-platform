@@ -391,7 +391,7 @@ Specifies the provider-specific virtual machine type.
 
 Provisioning
 
-Updating <sup>[1](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_mt_update)</sup>
+Updating: You can update your virtual machine type only within the general-purpose machine types. You cannot perform updates on compute-intensive machine types. For details, see [Machine Type](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__section_Machine_Type).
 
 </td>
 <td valign="top">
@@ -412,7 +412,7 @@ type: boolean
 </td>
 <td valign="top">
 
-Specifies if high availability zones are supported. This setting is permanent and cannot be updated <sup>[2](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_ha_update)</sup>.
+Specifies if high availability zones are supported. This setting is permanent and cannot be updated.
 
 If enabled, your resources are distributed across three zones to enhance fault tolerance.
 
@@ -425,7 +425,7 @@ High availability is not supported in the `azure_lite` plan.
 
 Provisioning
 
-Updating <sup>[2](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_ha_update)</sup>
+Updating: You can only use this parameter to update your Kyma runtime by creating a new additional worker node pool. You cannot update an existing additional worker node pool.
 
 </td>
 <td valign="top">
@@ -607,10 +607,6 @@ Key-value pairs where each key is a non-empty string and each value is a string.
 </td>
 </tr>
 </table>
-
-<sup>1</sup> You can update your virtual machine type only within the general-purpose machine types. You cannot perform updates on compute-intensive machine types. For details, see [Machine Type](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__section_Machine_Type).
-
-<sup>2</sup> You can only use this parameter to update your Kyma runtime by creating a new additional worker node pool. You cannot use it to update an existing additional worker node pool.
 
 
 
@@ -4768,6 +4764,11 @@ Region Technical Key
 Region Name
 
 </th>
+<th valign="top">
+
+Supports *Colocate Control Plane*
+
+</th>
 </tr>
 <tr>
 <td valign="top">
@@ -4777,7 +4778,12 @@ Region Name
 </td>
 <td valign="top">
 
-Europe \(Frankfurt\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Europe \(Frankfurt\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4789,7 +4795,12 @@ Europe \(Frankfurt\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-en
 </td>
 <td valign="top">
 
-Europe \(London\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Europe \(London\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4801,7 +4812,12 @@ Europe \(London\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-envi
 </td>
 <td valign="top">
 
-Europe \(Milan\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Europe \(Milan\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4813,7 +4829,12 @@ Europe \(Milan\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-envir
 </td>
 <td valign="top">
 
-Canada \(Montreal\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Canada \(Montreal\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4828,6 +4849,11 @@ Canada \(Montreal\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-en
 Brazil \(São Paulo\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -4837,7 +4863,12 @@ Brazil \(São Paulo\)
 </td>
 <td valign="top">
 
-US East \(VA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US East \(VA\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4849,7 +4880,12 @@ US East \(VA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environm
 </td>
 <td valign="top">
 
-US West \(Oregon\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US West \(Oregon\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4864,6 +4900,11 @@ US West \(Oregon\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-envi
 Japan \(Tokyo\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -4873,7 +4914,12 @@ Japan \(Tokyo\)
 </td>
 <td valign="top">
 
-South Korea \(Seoul\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+South Korea \(Seoul\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4885,7 +4931,12 @@ South Korea \(Seoul\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-e
 </td>
 <td valign="top">
 
-India \(Mumbai\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+India \(Mumbai\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4897,7 +4948,12 @@ India \(Mumbai\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-envir
 </td>
 <td valign="top">
 
-Singapore<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Singapore
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4909,7 +4965,12 @@ Singapore<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e
 </td>
 <td valign="top">
 
-Australia \(Sydney\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Australia \(Sydney\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4939,6 +5000,11 @@ Region Technical Key
 Region Name
 
 </th>
+<th valign="top">
+
+Supports *Colocate Control Plane*
+
+</th>
 </tr>
 <tr>
 <td valign="top">
@@ -4948,7 +5014,12 @@ Region Name
 </td>
 <td valign="top">
 
-Europe \(Frankfurt\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Europe \(Frankfurt\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4963,6 +5034,11 @@ Europe \(Frankfurt\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-e
 Europe \(Netherlands\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -4972,7 +5048,12 @@ Europe \(Netherlands\)
 </td>
 <td valign="top">
 
-US Central \(IA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US Central \(IA\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -4987,6 +5068,11 @@ US Central \(IA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-envir
 North America \(Oregon\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -4996,7 +5082,12 @@ North America \(Oregon\)
 </td>
 <td valign="top">
 
-North America \(Virginia\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+North America \(Virginia\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5011,6 +5102,11 @@ North America \(Virginia\)<sup>[7](provisioning-and-updating-parameters-in-the-k
 Brazil \(São Paulo\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5020,7 +5116,12 @@ Brazil \(São Paulo\)
 </td>
 <td valign="top">
 
-India \(Mumbai\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+India \(Mumbai\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5032,7 +5133,12 @@ India \(Mumbai\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-enviro
 </td>
 <td valign="top">
 
-India \(Delhi\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+India \(Delhi\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5047,6 +5153,11 @@ India \(Delhi\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-enviro
 Japan \(Osaka\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5056,7 +5167,12 @@ Japan \(Osaka\)
 </td>
 <td valign="top">
 
-Japan \(Tokyo\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Japan \(Tokyo\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5071,6 +5187,11 @@ Japan \(Tokyo\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-enviro
 Singapore \(Jurong West\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5083,6 +5204,11 @@ Singapore \(Jurong West\)
 Australia \(Sydney\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5092,7 +5218,12 @@ Australia \(Sydney\)
 </td>
 <td valign="top">
 
-KSA \(Dammam\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+KSA \(Dammam\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5105,6 +5236,11 @@ KSA \(Dammam\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environ
 <td valign="top">
 
 Israel \(Tel Aviv\)
+
+</td>
+<td valign="top">
+
+No
 
 </td>
 </tr>
@@ -5135,6 +5271,11 @@ Region Technical Key
 Region Name
 
 </th>
+<th valign="top">
+
+Supports *Colocate Control Plane*
+
+</th>
 </tr>
 <tr>
 <td valign="top">
@@ -5144,7 +5285,12 @@ Region Name
 </td>
 <td valign="top">
 
-US East \(VA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US East \(VA\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5159,6 +5305,11 @@ US East \(VA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environm
 US East 2 \(VA\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5171,6 +5322,11 @@ US East 2 \(VA\)
 US Central \(IA\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5180,7 +5336,12 @@ US Central \(IA\)
 </td>
 <td valign="top">
 
-US West \(WA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US West \(WA\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5195,6 +5356,11 @@ US West \(WA\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environm
 UK South \(London\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5205,6 +5371,11 @@ UK South \(London\)
 <td valign="top">
 
 Europe \(Frankfurt\)
+
+</td>
+<td valign="top">
+
+No
 
 </td>
 </tr>
@@ -5219,6 +5390,11 @@ Europe \(Frankfurt\)
 North EU \(Ireland\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5228,19 +5404,29 @@ North EU \(Ireland\)
 </td>
 <td valign="top">
 
-Europe \(Netherlands\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Europe \(Netherlands\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-`switzerlandnorth`
+`switzerlandnorth` \(Not available with the `azure_lite` plan.\)
 
 </td>
 <td valign="top">
 
-Switzerland \(Zurich\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>, <sup>[8](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_not_azure_lite)</sup>
+Switzerland \(Zurich\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5252,7 +5438,12 @@ Switzerland \(Zurich\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-
 </td>
 <td valign="top">
 
-Japan \(Tokyo\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Japan \(Tokyo\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5267,6 +5458,11 @@ Japan \(Tokyo\) <sup>[7](provisioning-and-updating-parameters-in-the-kyma-enviro
 Singapore
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5276,7 +5472,12 @@ Singapore
 </td>
 <td valign="top">
 
-Australia \(Sydney\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Australia \(Sydney\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5291,6 +5492,11 @@ Australia \(Sydney\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-en
 Brazil \(São Paulo\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5303,24 +5509,30 @@ Brazil \(São Paulo\)
 Canada \(Toronto\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
 
-`chinanorth3`
+`chinanorth3` \(This region is available only in the subaccount region cf-cn20 and is the sole region available within the Microsoft Azure \(`azure`\) plan in China.\)
 
 </td>
 <td valign="top">
 
-China \(North 3\) <sup>[9](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_china_on_azure)</sup>
+China \(North 3\)
+
+</td>
+<td valign="top">
+
+No
 
 </td>
 </tr>
 </table>
-
-<sup>8</sup> Not available with the `azure_lite` plan.
-
-<sup>9</sup> This region is available only in the subaccount region cf-cn20 and is the sole region available within the Microsoft Azure \(`azure`\) plan in China.
 
 
 
@@ -5345,6 +5557,11 @@ Region Technical Key
 Region Name
 
 </th>
+<th valign="top">
+
+Supports *Colocate Control Plane*
+
+</th>
 </tr>
 <tr>
 <td valign="top">
@@ -5354,7 +5571,12 @@ Region Name
 </td>
 <td valign="top">
 
-Germany \(Rot\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+Germany \(Rot\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5369,6 +5591,11 @@ Germany \(Rot\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environ
 Germany \(Frankfurt\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5378,7 +5605,12 @@ Germany \(Frankfurt\)
 </td>
 <td valign="top">
 
-US East \(Sterling\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__footnote_colocate_cp)</sup>
+US East \(Sterling\)
+
+</td>
+<td valign="top">
+
+Yes
 
 </td>
 </tr>
@@ -5393,6 +5625,11 @@ US East \(Sterling\)<sup>[7](provisioning-and-updating-parameters-in-the-kyma-en
 US West \(Colorado\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5403,6 +5640,11 @@ US West \(Colorado\)
 <td valign="top">
 
 Australia \(Sydney\)
+
+</td>
+<td valign="top">
+
+No
 
 </td>
 </tr>
@@ -5417,6 +5659,11 @@ Australia \(Sydney\)
 Japan \(Tokyo\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -5427,6 +5674,11 @@ Japan \(Tokyo\)
 <td valign="top">
 
 UAE \(Dubai\)
+
+</td>
+<td valign="top">
+
+No
 
 </td>
 </tr>
@@ -5453,6 +5705,11 @@ Region Technical Key
 Region Name
 
 </th>
+<th valign="top">
+
+Supports *Colocate Control Plane*
+
+</th>
 </tr>
 <tr>
 <td valign="top">
@@ -5465,17 +5722,20 @@ Region Name
 China \(Shanghai\)
 
 </td>
+<td valign="top">
+
+No
+
+</td>
 </tr>
 </table>
-
-<sup>7</sup> Supports the *Colocate Control Plane* feature. For more information, see [Colocate Control Plane](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__section_shoot_and_seed).
 
 **Related Information**  
 
 
 [Creating Kyma Instances](creating-kyma-instances-09dd313.md "Set up a Kubernetes cluster with Kyma runtime on SAP platform and use it to build applications and extensions to your SAP and third-party solutions. You can create one or multiple Kyma clusters in a single SAP BTP subaccount.")
 
-[Available Plans in the Kyma Environment](available-plans-in-the-kyma-environment-befe01d.md "Depending on your global account type, you have access to a different plan that specifies the cluster parameters for the Kyma environment.")
+[Available Plans in the Kyma Environment](available-plans-in-the-kyma-environment-befe01d.md "Depending on your global account type, you have access to a different service plan that specifies the cluster parameters for the Kyma environment.")
 
 [Regions for the Kyma Environment](../10-concepts/regions-for-the-kyma-environment-557ec3a.md "To work with the Kyma environment, you must specify the region for both your subaccount and the cluster.")
 

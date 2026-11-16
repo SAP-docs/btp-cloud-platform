@@ -2,9 +2,9 @@
 
 <link rel="stylesheet" type="text/css" href="../css/sap-icons.css"/>
 
-# Getting Started with a Trial Kyma Instance
+# Getting Started with a Trial Kyma Runtime Instance
 
-Get started with a trial Kyma runtime on SAP platform instance, and explore its features and capabilities.
+Get started with a trial instance of Kyma runtime on SAP platform, and explore its features and capabilities.
 
 
 
@@ -143,16 +143,16 @@ Get started with a trial Kyma runtime on SAP platform instance, and explore its 
 
     You have successfully set up your entitlements.
 
-4.  Request a trial Kyma instance.
+4.  Request a trial Kyma runtime instance.
 
-    To request a trial Kyma instance, contact SAP using one of the following methods:
+    To request a trial Kyma runtime instance, contact SAP using one of the following methods:
 
     -   Open a support ticket for the `BC-CP-XF-KYMA` component. See [Getting Support](https://help.sap.com/docs/btp/sap-business-technology-platform/btp-getting-support?version=Cloud&locale=en-US).
 
-    -   Send an email to [kyma@sap.com](mailto:kyma@sap.com) with the subject `SAP BTP, Kyma Runtime Trial Request`, using the following template:
+    -   Send an email to [kyma@sap.com](mailto:kyma@sap.com) with the subject `Kyma Runtime on SAP Platform: Trial Request`, using the following template:
 
         ```
-        I would like to request access to the SAP BTP, Kyma runtime trial.
+        I would like to request access to the trial instance of Kyma runtime on SAP platform.
         
         Please find the required details below:
         

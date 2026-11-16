@@ -58,7 +58,7 @@ Enterprise account
 
 Partner Test, Demo, and Development account
 
-Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Instance](../20-getting-started/getting-started-with-a-trial-kyma-instance-ccb83c7.md)\)
+Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Runtime Instance](../20-getting-started/getting-started-with-a-trial-kyma-runtime-instance-ccb83c7.md)\)
 
 </td>
 <td valign="top">
@@ -538,7 +538,7 @@ The only available cluster region is China \(North 3\) \(`chinanorth3`\). See [C
 
 Enterprise account
 
-Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Instance](../20-getting-started/getting-started-with-a-trial-kyma-instance-ccb83c7.md)\)
+Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Runtime Instance](../20-getting-started/getting-started-with-a-trial-kyma-runtime-instance-ccb83c7.md)\)
 
 </td>
 <td valign="top">
@@ -576,7 +576,7 @@ US East \(VA\)
 
 Enterprise account
 
-Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Instance](../20-getting-started/getting-started-with-a-trial-kyma-instance-ccb83c7.md)\)
+Trial account \(available only on request; for more information, see [Getting Started with a Trial Kyma Runtime Instance](../20-getting-started/getting-started-with-a-trial-kyma-runtime-instance-ccb83c7.md)\)
 
 </td>
 <td valign="top">
@@ -2734,7 +2734,7 @@ For more information about the load balancers and their features, see the offici
 
 [Creating Kyma Instances](../50-administration-and-ops/creating-kyma-instances-09dd313.md "Set up a Kubernetes cluster with Kyma runtime on SAP platform and use it to build applications and extensions to your SAP and third-party solutions. You can create one or multiple Kyma clusters in a single SAP BTP subaccount.")
 
-[Available Plans in the Kyma Environment](../50-administration-and-ops/available-plans-in-the-kyma-environment-befe01d.md "Depending on your global account type, you have access to a different plan that specifies the cluster parameters for the Kyma environment.")
+[Available Plans in the Kyma Environment](../50-administration-and-ops/available-plans-in-the-kyma-environment-befe01d.md "Depending on your global account type, you have access to a different service plan that specifies the cluster parameters for the Kyma environment.")
 
 [Provisioning and Updating Parameters in the Kyma Environment](../50-administration-and-ops/provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md "When creating a Kyma cluster, you can configure various parameters to adjust it to your specific needs.")
 

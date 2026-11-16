@@ -2,7 +2,7 @@
 
 # Accessing Your Audit Log Data
 
-Use the credentials stored in your Kyma cluster to query your audit log data using the SAP Audit Log Retrieval API v2.
+Use the credentials stored in your Kyma runtime cluster to query your audit log data using the SAP Audit Log Retrieval API v2.
 
 
 
@@ -10,7 +10,7 @@ Use the credentials stored in your Kyma cluster to query your audit log data usi
 
 ## Prerequisites
 
--   You have a Kyma instance created. See [Creating Kyma Instances](creating-kyma-instances-09dd313.md).
+-   You have a Kyma runtime instance created. See [Creating Kyma Instances](creating-kyma-instances-09dd313.md).
 
 -   You have the *Audit Log Access* \(`auditLogAccess`\) parameter enabled. See [Audit Log Access](provisioning-and-updating-parameters-in-the-kyma-environment-e2e13bf.md#loioe2e13bfaa2f54a4fb179f0f1f840353a__section_audit_log_access).
 
@@ -21,7 +21,7 @@ Use the credentials stored in your Kyma cluster to query your audit log data usi
 
 ## Context
 
-When you enable the *Audit Log Access* parameter, Kyma stores the audit log read credentials in a Kubernetes Secret named `auditlog-read-credentials` in the `kyma-system` namespace of your cluster. The Secret contains the following fields:
+When you enable the *Audit Log Access* parameter, Kyma runtime stores the audit log read credentials in a Kubernetes Secret named `auditlog-read-credentials` in the `kyma-system` namespace of your cluster. The Secret contains the following fields:
 
 
 <table>
@@ -94,7 +94,7 @@ OAuth 2.0 token endpoint
 
 ## Procedure
 
-1.  Connect to your Kyma cluster using kubectl. See [Access a Kyma Instance Using kubectl](https://help.sap.com/docs/btp/sap-business-technology-platform/access-kyma-instance-using-kubectl?locale=en-US&version=Cloud).
+1.  Connect to your Kyma runtime cluster using kubectl. See [Access a Kyma Instance Using kubectl](https://help.sap.com/docs/btp/sap-business-technology-platform/access-kyma-instance-using-kubectl?locale=en-US&version=Cloud).
 
 2.  To retrieve the Secret, run:
 
